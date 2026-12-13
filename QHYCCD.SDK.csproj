@@ -6,6 +6,7 @@
 	<RootNamespace>QHYCCD.SDK</RootNamespace>
 	<AssemblyName>QHYCCD.SDK</AssemblyName>
 	<PackageLicenseFile>license.txt</PackageLicenseFile>
+	<PackageReadmeFile>README.md</PackageReadmeFile>
 	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	<DebugType>embedded</DebugType>
 	<!-- The package id carries the org prefix (SharpAstro/.github#20). Up to 2.4 it was
@@ -31,6 +32,7 @@
 
   <ItemGroup>
 	<None Include="license.txt" PackagePath="" Pack="True" />
+	<None Include="README.md" PackagePath="" Pack="True" />
 	<None Include="lib/x86/qhyccd.dll" PackagePath="runtimes/win-x86/native" Pack="True" />
 	<None Include="lib/x64/qhyccd.dll" PackagePath="runtimes/win-x64/native" Pack="True" />
 	<None Include="lib/linux-x64/libqhyccd.so" PackagePath="runtimes/linux-x64/native" Pack="True" />
